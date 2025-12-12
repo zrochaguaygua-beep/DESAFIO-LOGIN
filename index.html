@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>login</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/main.js"></script>
+</head>
+<body>
+    <h1>Sistema de Registro y Login</h1>
+
+    <div id="registro" class="seccion">
+        <h2>Registro</h2>
+        <label>Nombre completo:</label>
+        <input type="text" id="regNombre">
+
+        <label>Nombre de usuario (Correo):</label>
+        <input type="text" id="regCorreo">
+
+        <label>Número de móvil:</label>
+        <input type="text" id="regCel">
+
+        <label>Contraseña:</label>
+        <input type="password" id="regPass">
+        <input type="checkbox" onclick="ver('regPass')" class="chk"> Mostrar
+        <br>
+
+        <button onclick="registrar()">Crear Cuenta</button>
+        <p id="mensajeRegistro" class="msg"></p>
+        <hr>
+        <button onclick="mostrar('login')">Ya tengo cuenta</button>
+    </div>
+
+    <div id="login" class="seccion">
+        <h2>Inicio de Sesión</h2>
+
+        <label>Usuario (Correo):</label>
+        <input type="text" id="logCorreo">
+
+        <label>Contraseña:</label>
+        <input type="password" id="logPass">
+        <input type="checkbox" onclick="ver('logPass')" class="chk"> Mostrar
+        <br>
+
+        <button onclick="iniciar()">Ingresar</button>
+        <p id="mensajeLogin" class="msg"></p>
+        
+        <button id="btnRecuperar" onclick="mostrar('recuperar')" style="display:none;">
+            Recuperar contraseña
+        </button>
+        <hr>
+        <button onclick="mostrar('registro')">Crear nueva cuenta</button>
+    </div>
+
+    <div id="recuperar" class="seccion">
+        <h2>Recuperar Contraseña</h2>
+        
+        <label>Nueva contraseña:</label>
+        <input type="password" id="newPass">
+        <input type="checkbox" onclick="ver('newPass')" class="chk"> Mostrar
+        <br>
+
+        <button onclick="actualizarPass()">Actualizar</button>
+        <p id="mensajeRecuperar" class="msg"></p>
+        <hr>
+        <button onclick="mostrar('login')">Volver al Login</button>
+    </div>
+
+    
+</body>
+</html>
